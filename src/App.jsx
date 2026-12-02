@@ -326,8 +326,13 @@ function App() {
                 <span>CSS</span>
               </div>
 
-              <a href="#contact" className="project-link">
-                Internship Experience <span>↗</span>
+             <a
+               href="https://github.com/yadavsantu/Sumitra-LMS"
+               target="_blank"
+               rel="noopener noreferrer"
+               className="project-link"
+              >
+                 View on GitHub <span>↗</span>
               </a>
             </div>
           </div>
